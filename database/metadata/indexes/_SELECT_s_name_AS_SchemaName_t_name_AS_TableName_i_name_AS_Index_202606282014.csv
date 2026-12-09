@@ -1,0 +1,17 @@
+"SchemaName","TableName","IndexName","IndexType","ColumnName","KeyOrder","IsPrimaryKey","IsUnique"
+dbo,BTC,PK_BTC,CLUSTERED,BtcNo,1,1,1
+dbo,BTC,PK_BTC,CLUSTERED,YearID,2,1,1
+dbo,BTCAgents,PK_BTCAgents,CLUSTERED,BookID,1,1,1
+dbo,BTCAgents,PK_BTCAgents,CLUSTERED,BookYID,2,1,1
+dbo,BTCDestination,PK_BTCDestination,CLUSTERED,SerialNo,1,1,1
+dbo,BTCDrivers,PK_BTCDrivers,CLUSTERED,BTCDrvID,1,1,1
+dbo,EmployeeGroup,PK_EmployeeGroup,CLUSTERED,EGroupID,1,1,1
+dbo,Employees,PK_Employees,CLUSTERED,EmpID,1,1,1
+dbo,ExpGatePass,PK_VehMonitor,CLUSTERED,GatePassID,1,1,1
+dbo,ExpGatePass,PK_VehMonitor,CLUSTERED,GatePassYID,2,1,1
+dbo,VehicleAccidentSeverityLevels,PK__VehicleA__C618A9515834E2CA,CLUSTERED,SeverityID,1,1,1
+dbo,VehicleAccidentTypes,PK__VehicleA__DF01314AC559DAFD,CLUSTERED,AccidentTypeID,1,1,1
+dbo,VehicleDriverAssignment,PK_VehicleDriverAssignment,CLUSTERED,AssignmentID,1,1,1
+dbo,VehicleInsClaims,PK_VehicleInsClaims,CLUSTERED,Policy No,1,1,1
+dbo,VehicleInsurance,PK_VehicleInsurance,CLUSTERED,Policy No,1,1,1
+dbo,VehicleList,PK_VehicleList,CLUSTERED,Vehicle No,1,1,1
